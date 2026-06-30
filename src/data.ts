@@ -158,6 +158,90 @@ export const SAMPLE_RECIPES: Recipe[] = [
         note: "I added a pinch of nutmeg and some leftover lemon zest. It absolutely lifted the cream sauce!"
       }
     ]
+  },
+  {
+    id: "frittata",
+    title: "Crispy Scraps Frittata",
+    image: "https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&q=80&w=600",
+    prepTime: "10 mins",
+    cookTime: "15 mins",
+    serves: "2 people",
+    tags: ["Vegetarian", "Quick", "Low Waste"],
+    usesYourIngredients: ["Eggs", "Spinach", "Onion"],
+    alsoNeed: ["Cheese", "Olive Oil", "Herbs"],
+    description: "The ultimate pan-sear masterpiece to sweep up any roasted veggies, meats, and cheese scraps remaining from the week.",
+    steps: [
+      {
+        number: 1,
+        title: "Sauté the Scraps",
+        description: "Heat oil in an oven-safe skillet. Toss in your leftover onion, spinach, or other veggie scraps. Sauté for 3-4 minutes until softened and hot.",
+        image: "https://images.unsplash.com/photo-1541532713592-79a0317b6b77?auto=format&fit=crop&q=80&w=600"
+      },
+      {
+        number: 2,
+        title: "Pour in Egg Mixture",
+        description: "Whisk 5-6 eggs with a splash of milk or cream, salt, and pepper. Pour directly over your sautéed veggie scraps and tilt the pan to distribute evenly.",
+        image: "https://images.unsplash.com/photo-1598449356475-b9f71db7d847?auto=format&fit=crop&q=80&w=600"
+      },
+      {
+        number: 3,
+        title: "Bake or Broil",
+        description: "Sprinkle any cheese scraps on top. Cook on medium heat until the edges are set, then transfer to a broiler for 2-3 minutes until golden brown and puffed.",
+        image: "https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&q=80&w=600"
+      }
+    ],
+    sustainabilityTip: "Frittatas are highly forgiving. You can use literally any leftover vegetable, cooked potato slices, or bits of protein. If you have some wilted parsley, chop it up and throw it in!",
+    chefNotes: [
+      {
+        author: "Julian S.",
+        initials: "JS",
+        avatarBg: "bg-[#2e150b] text-[#ffdbcf]",
+        time: "3 days ago",
+        note: "This is my absolute favorite Sunday evening routine. Empty the fridge, fill the belly!"
+      }
+    ]
+  },
+  {
+    id: "apple_bake",
+    title: "Stale Bread Apple Bake",
+    image: "https://images.unsplash.com/photo-1517433456452-f9633a875f6f?auto=format&fit=crop&q=80&w=600",
+    prepTime: "15 mins",
+    cookTime: "30 mins",
+    serves: "4 people",
+    tags: ["Dessert", "Comfort Food", "Sweet"],
+    usesYourIngredients: ["Onion"], // Placeholder or fallback
+    alsoNeed: ["Stale Bread", "Apples", "Cinnamon", "Sugar", "Milk", "Eggs"],
+    description: "Rescue hardened baguette slices or dry bread rolls and convert them into a warm, custardy apple pudding.",
+    steps: [
+      {
+        number: 1,
+        title: "Tear and Soak",
+        description: "Cut or tear your stale bread into bite-sized cubes. Soak them in a mixture of whisked milk, eggs, cinnamon, and a touch of brown sugar for 10 minutes.",
+        image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=600"
+      },
+      {
+        number: 2,
+        title: "Layer with Apple Scraps",
+        description: "Core and slice any soft or bruised apples. Toss them in sugar and cinnamon, then layer them alternately with the soaked bread pieces in a baking dish.",
+        image: "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&q=80&w=600"
+      },
+      {
+        number: 3,
+        title: "Bake until Custardy",
+        description: "Bake at 350°F (175°C) for 30 minutes until the top is crispy and brown, and the center is set into a delicious hot bread-and-butter style pudding.",
+        image: "https://images.unsplash.com/photo-1517433456452-f9633a875f6f?auto=format&fit=crop&q=80&w=600"
+      }
+    ],
+    sustainabilityTip: "Bruised or soft apples actually bake better than crisp ones, because their cellular walls have weakened, meaning they caramelize much faster and sweeter!",
+    chefNotes: [
+      {
+        author: "Julian S.",
+        initials: "JS",
+        avatarBg: "bg-[#2e150b] text-[#ffdbcf]",
+        time: "5 days ago",
+        note: "I sprinkle some crushed walnuts on top for a delightful crunch. Zero crumbs left over!"
+      }
+    ]
   }
 ];
 
