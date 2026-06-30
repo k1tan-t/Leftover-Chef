@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-primary: #006e1c;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #4caf50;
+  --color-on-primary-container: #003c0b;
+  --color-primary-fixed: #94f990;
+  --color-on-primary-fixed-variant: #005313;
+  --color-background: #fbf9f5;
+  --color-surface: #fbf9f5;
+  --color-on-surface: #1b1c1a;
+  --color-on-surface-variant: #3f4a3c;
+  --color-surface-container: #efeeea;
+  --color-surface-container-low: #f5f3ef;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-highest: #e4e2de;
+  --color-secondary-container: #ff9800;
+  --color-on-secondary-container: #653900;
+  --color-outline-variant: #becab9;
+  --color-error: #ba1a1a;
+  --color-outline: #6f7a6b;
+  --color-surface-variant: #e4e2de;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.ingredient-chip-appear {
+  animation: chipIn 0.3s ease-out forwards;
+}
+
+@keyframes chipIn {
+  from { opacity: 0; transform: translateY(10px) scale(0.9); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.recipe-card-shadow {
+  box-shadow: 0 4px 20px rgba(0, 110, 28, 0.04);
+}
+
+.recipe-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0, 110, 28, 0.08);
+}

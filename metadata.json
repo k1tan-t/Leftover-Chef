@@ -1,0 +1,6 @@
+{
+  "name": "LeftoverChef",
+  "description": "Suggests delicious recipes based on ingredients you already have to reduce food waste.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
